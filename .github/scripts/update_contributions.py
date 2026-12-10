@@ -107,7 +107,10 @@ def update_profile(original: str, items: list[dict], updated_on: str) -> str:
         raise RuntimeError("No external merged PRs: refusing to replace existing profile")
     total = sum(repos.values())
     repeat = sum(number >= 2 for number in repos.values())
-    headline = f"**{total} merged upstream pull requests.**"
+    headline = (
+        f"**{total}** merged upstream pull requests · "
+        f"**{len(repos)}** upstream repositories"
+    )
     summary = (
         f"Of the {len(repos)} upstream repositories I contributed to, "
         f"{repeat} merged two or more of my pull requests.\n\n"
