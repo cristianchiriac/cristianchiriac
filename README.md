@@ -16,15 +16,13 @@ I work on detection engineering and threat hunting, and I spend a good part of m
 
 <table>
   <tr>
-    <td width="190" align="center" valign="middle">
+    <td>
       <a href="https://github.com/apache/caldera">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/caldera-logo-dark-theme.png">
-          <img src="assets/caldera-logo-light-theme.png" width="150" alt="Apache Caldera logo">
+          <img src="assets/caldera-logo-light-theme.png" width="130" align="left" alt="Apache Caldera logo">
         </picture>
       </a>
-    </td>
-    <td valign="middle">
       <a href="https://github.com/apache/caldera"><b>apache/caldera</b></a> is an automated adversary emulation platform built on MITRE ATT&amp;CK, now in incubation at the Apache Software Foundation.<br><br>
       I contribute to the core platform as an outside contributor. My current work makes Caldera easier to install, configure and support: catching broken installs and bad configuration before the server starts, and producing diagnostics that are safe to share.<br><br>
       <a href="https://github.com/apache/caldera">Project</a> · <a href="https://github.com/apache/caldera/pulls?q=is%3Apr+author%3Acristianchiriac">My Caldera pull requests</a>
