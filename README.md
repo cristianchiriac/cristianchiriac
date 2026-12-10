@@ -30,18 +30,6 @@ I work on detection engineering and threat hunting, and I spend a good part of m
   </tr>
 </table>
 
-### Selected contributions
-
-| PR | What it does | Status |
-| --- | --- | --- |
-| [#3447](https://github.com/apache/caldera/pull/3447) | Privacy-preserving support diagnostic bundles: an allowlisted report that leaves out credentials and operational data | ![#3447 status](https://img.shields.io/github/pulls/detail/state/apache/caldera/3447?style=flat-square&label=) |
-| [#3446](https://github.com/apache/caldera/pull/3446) | Install Python dependencies only for the plugins you enable | ![#3446 status](https://img.shields.io/github/pulls/detail/state/apache/caldera/3446?style=flat-square&label=) |
-| [#3445](https://github.com/apache/caldera/pull/3445) | Configuration validator that reports file, line, column and a suggested fix before startup | ![#3445 status](https://img.shields.io/github/pulls/detail/state/apache/caldera/3445?style=flat-square&label=) |
-| [#3442](https://github.com/apache/caldera/pull/3442) | Check Node.js and Go versions against plugin requirements (builds on #3441) | ![#3442 status](https://img.shields.io/github/pulls/detail/state/apache/caldera/3442?style=flat-square&label=) |
-| [#3441](https://github.com/apache/caldera/pull/3441) | Standalone installation doctor for dependencies, plugins and the frontend build | ![#3441 status](https://img.shields.io/github/pulls/detail/state/apache/caldera/3441?style=flat-square&label=) |
-| [#3419](https://github.com/apache/caldera/pull/3419) | Fix the `wheel`/`packaging` dependency conflict. Shipped unchanged in Caldera 5.4.0 through [#3432](https://github.com/apache/caldera/pull/3432) | ![#3432 status](https://img.shields.io/github/pulls/detail/state/apache/caldera/3432?style=flat-square&label=via%20%233432) |
-| [#3417](https://github.com/apache/caldera/pull/3417) | Correct the versioned clone command in the installation docs | ![#3417 status](https://img.shields.io/github/pulls/detail/state/apache/caldera/3417?style=flat-square&label=) |
-
 <table>
   <tr>
     <td valign="top" width="50%">
@@ -66,7 +54,7 @@ I work on detection engineering and threat hunting, and I spend a good part of m
 
 ## Other open-source work
 
-| Project | Selected contributions |
+| Project | Contributions |
 | --- | --- |
 | **[SigmaHQ](https://github.com/SigmaHQ)** | Fixed OR/AND precedence bugs that silently widened generated queries in the [Splunk](https://github.com/SigmaHQ/pySigma-backend-splunk/pull/77) and [CrowdStrike](https://github.com/SigmaHQ/pySigma-backend-crowdstrike/pull/25) backends. Ported several backends and pipelines to pySigma 2.0. |
 | **[Velociraptor](https://github.com/Velocidex/velociraptor)** | Replaced [revoked ATT&amp;CK technique IDs](https://github.com/Velocidex/velociraptor/pull/5047) in artifacts and fixed [process creation times](https://github.com/Velocidex/velociraptor/pull/5075) in Windows process listings. |
@@ -87,13 +75,11 @@ I work on detection engineering and threat hunting, and I spend a good part of m
     <th align="left" width="33%">Security research</th>
   </tr>
   <tr>
-    <td valign="top">Threat hunting<br>Detection engineering<br>Incident response<br>OT/ICS security</td>
+    <td valign="top">Threat hunting<br>Detection engineering<br>Incident response</td>
     <td valign="top">Detection-as-Code<br>SIEM integrations<br>Detection validation<br>CI/CD workflows<br>MITRE ATT&amp;CK</td>
     <td valign="top">Adversary emulation<br>Purple teaming<br>Open-source security<br>AI security</td>
   </tr>
 </table>
-
-**Tools I work with:** Splunk Enterprise Security · Google SecOps · Apache Caldera · Sigma · OpenCTI · GitHub Actions · Windows security · Python
 
 ---
 
