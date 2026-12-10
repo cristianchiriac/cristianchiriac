@@ -1,16 +1,7 @@
 # Cristian Chiriac
 
-**Detection Engineer · Threat Hunter · Open Source Contributor**
 
-I work on detection engineering and threat hunting, and I spend a good part of my open-source time on Apache Caldera, the adversary emulation platform. Most of my other upstream fixes land in tools defenders depend on every day: Sigma backends, Velociraptor, OpenCTI connectors and cloud compliance checks.
 
-<!-- BEGIN UPSTREAM TOTAL -->
-**168** merged upstream pull requests · **109** upstream repositories
-<!-- END UPSTREAM TOTAL -->
-
-![Profile views](https://komarev.com/ghpvc/?username=cristianchiriac&label=Profile+views&color=0a0a0a&style=flat-square)
-
----
 
 ## Featured project · Apache Caldera (incubating)
 
