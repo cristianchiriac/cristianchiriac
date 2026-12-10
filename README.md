@@ -34,7 +34,7 @@ I work on detection engineering and threat hunting, and I spend a good part of m
 
 ### Selected contributions
 
-| Pull request | What it does | Status |
+| PR | What it does | Status |
 | --- | --- | --- |
 | [#3447](https://github.com/apache/caldera/pull/3447) | Privacy-preserving support diagnostic bundles: an allowlisted report that leaves out credentials and operational data | ![#3447 status](https://img.shields.io/github/pulls/detail/state/apache/caldera/3447?style=flat-square&label=) |
 | [#3446](https://github.com/apache/caldera/pull/3446) | Install Python dependencies only for the plugins you enable | ![#3446 status](https://img.shields.io/github/pulls/detail/state/apache/caldera/3446?style=flat-square&label=) |
@@ -110,13 +110,13 @@ Of the 109 upstream repositories I contributed to, 34 merged two or more of my p
 <a href="https://github.com/stats-organization/github-stats-extended">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=cristianchiriac&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=EDEDED&amp;text_color=B5B5B5&amp;icon_color=EDEDED">
-    <img height="165" src="https://github-stats-extended.vercel.app/api?username=cristianchiriac&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=0A0A0A&amp;text_color=363636&amp;icon_color=0A0A0A" alt="GitHub profile statistics for cristianchiriac">
+    <img src="https://github-stats-extended.vercel.app/api?username=cristianchiriac&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=0A0A0A&amp;text_color=363636&amp;icon_color=0A0A0A" alt="GitHub profile statistics for cristianchiriac">
   </picture>
 </a>
 <a href="https://github.com/stats-organization/github-stats-extended">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=cristianchiriac&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true&amp;custom_title=Public%20repository%20languages&amp;title_color=EDEDED&amp;text_color=B5B5B5">
-    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=cristianchiriac&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true&amp;custom_title=Public%20repository%20languages&amp;title_color=0A0A0A&amp;text_color=363636" alt="Public repository languages for cristianchiriac">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=cristianchiriac&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;disable_animations=true&amp;custom_title=Public%20repository%20languages&amp;title_color=0A0A0A&amp;text_color=363636" alt="Public repository languages for cristianchiriac">
   </picture>
 </a>
 
